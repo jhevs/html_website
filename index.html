@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CLICKERS Technologies web</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Modern Minimalist Header  -->
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo">
+        <span class="logo-text">CLICKERS</span>
+        <span class="logo-badge">Technologies</span>
+      </div>
+
+      <div class="search">
+        <div class="search-input-container">
+          <i class="fas fa-search" style="color: var(--light-muted);"></i>
+          <input id="searchInput" placeholder="Search for product(s)">
+          <button onclick="doSearch()">
+            <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="icons">
+        <button class="icon-btn">
+          <i class="fas fa-truck"></i>
+          <span>Orders</span>
+        </button>
+        
+        <button class="icon-btn">
+          <i class="fas fa-user"></i>
+          <span>Account</span>
+        </button>
+        
+        <button class="icon-btn">
+          <i class="fas fa-shopping-cart"></i>
+          <span>Cart</span>
+          <span class="cart-badge">3</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation remains the same -->
+  <nav class="main-nav">
+    <div class="nav-container">
+      <nav>
+        <!-- LAPTOPS -->
+        <div class="nav-item">
+          <a href="#">
+            <i class="fas fa-laptop"></i> Laptops
+            <i class="fas fa-chevron-down dropdown-arrow"></i>
+          </a>
+          <div class="dropdown">
+            <a href="#">Acer</a>
+            <a href="#">Asus</a>     
+            <a href="#">Lenovo</a>
+          </div>
+        </div>
+
+        <!-- Components -->
+        <div class="nav-item">
+          <a href="#">
+            <i class="fas fa-microchip"></i> Components
+            <i class="fas fa-chevron-down dropdown-arrow"></i>
+          </a>
+          <div class="dropdown">
+            <a href="#">Processors</a>
+            <a href="#">Graphics Cards</a>
+          </div>
+        </div>
+
+        <!-- Desktops -->
+        <div class="nav-item">
+          <a href="#">
+            <i class="fas fa-desktop"></i> Desktops
+            <i class="fas fa-chevron-down dropdown-arrow"></i>
+          </a>
+          <div class="dropdown">
+            <a href="#">Gaming Desktops</a>
+            <a href="#">Workstations</a>
+          </div>
+        </div>
+
+        <!-- Peripherals -->
+        <div class="nav-item">
+          <a href="#">
+            <i class="fas fa-headphones"></i> Peripherals
+            <i class="fas fa-chevron-down dropdown-arrow"></i>
+          </a>
+          <div class="dropdown">
+            <a href="#">Keyboards</a>
+            <a href="#">Mice</a>
+          </div>
+        </div>
+
+        <!-- Accessories -->
+        <div class="nav-item">
+          <a href="#">
+            <i class="fas fa-plug"></i> Accessories
+            <i class="fas fa-chevron-down dropdown-arrow"></i>
+          </a>
+          <div class="dropdown">
+            <a href="#">Cables</a>
+            <a href="#">Chargers</a>
+          </div>
+        </div>
+
+        <!-- OS & Software -->
+        <div class="nav-item">
+          <a href="#">
+            <i class="fas fa-code"></i> OS & Software
+            <i class="fas fa-chevron-down dropdown-arrow"></i>
+          </a>
+          <div class="dropdown">
+            <a href="#">Windows 11</a>
+            <a href="#">Office Suite</a>
+          </div>
+        </div>
+
+        <!-- Networking -->
+        <div class="nav-item">
+          <a href="#">
+            <i class="fas fa-wifi"></i> Networking
+            <i class="fas fa-chevron-down dropdown-arrow"></i>
+          </a>
+          <div class="dropdown">
+            <a href="#">Routers</a>
+            <a href="#">Adapter</a>
+            <a href="#">Access Points</a>
+          </div>
+        </div>
+
+        <!-- Gadgets -->
+        <div class="nav-item">
+          <a href="#">
+            <i class="fas fa-mobile-alt"></i> Gadgets
+            <i class="fas fa-chevron-down dropdown-arrow"></i>
+          </a>
+          <div class="dropdown">
+            <a href="#">Smart Watch</a>
+            <a href="#">Smart Phones</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="container">
+    <div class="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?q=80&w=2052" class="carousel-image" alt="Tech Sale">
+          <div class="carousel-caption">
+            <h3>Summer Tech Sale</h3>
+            <p>Up to 40% off on selected items</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?q=80&w=2070" class="carousel-image" alt="New Laptops">
+          <div class="carousel-caption">
+            <h3>New Gaming Laptops</h3>
+            <p>Experience next-level performance</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?q=80&w=2020" class="carousel-image" alt="Gaming Setup">
+          <div class="carousel-caption">
+            <h3>Ultimate Gaming Setup</h3>
+            <p>Everything you need for the perfect gaming experience</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control prev" onclick="moveSlide(-1)">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="carousel-control next" onclick="moveSlide(1)">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+
+    <!-- Modern Hero Section -->
+    <div class="hero">
+      <div class="hero-content">
+        <span class="hero-badge">Limited Time Offer</span>
+        <h1 class="hero-title">Build Your <span>Dream PC</span> With Premium Components</h1>
+        <p class="hero-subtitle">Customize your perfect setup with our wide selection of components and peripherals. Get expert advice and support throughout your building journey.</p>
+        
+        <div class="hero-cta">
+          <button class="hero-btn hero-btn-primary">
+            <i class="fas fa-tools"></i> Start Building
+          </button>
+        </div>
+        
+        <div class="hero-features">
+          <div class="hero-feature">
+            <div class="feature-icon">
+              <i class="fas fa-shipping-fast"></i>
+            </div>
+            <span class="feature-text">Same-Day Delivery</span>
+          </div>
+          <div class="hero-feature">
+            <div class="feature-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <span class="feature-text">Tailored Assistance </span>
+          </div>
+          <div class="hero-feature">
+            <div class="feature-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <span class="feature-text">(7) Days Replacement</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-image">
+        <img src="assets/images/heroimg.jpg" alt="Custom Gaming PC" class="hero-img">
+      </div>
+    </div>
+
+    <div class="section-title">
+      <h3>Featured Builds</h3>
+    </div>
+
+    <div class="products">
+      <div class="card">
+        <div class="card-header">
+          <h3>Prometheus</h3>
+        </div>
+        <div class="card-content">
+          <img src="assets/images/build_1.jpg" class="product-image" alt="PB1">
+          <div class="product-details">
+            <p><strong>Quick Specs:</strong> R5 7500f + RTX 5060, 16GB RAM, 1TB SSD</p>
+          </div>
+          <div class="divider"></div>
+          <div class="price-section">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>54 999</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>62 000</span>
+            <div class="badge">On Sale</div>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+            <button class="btn btn-secondary">View Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Aeries</h3>
+        </div>
+        <div class="card-content">
+          <img src="assets/images/build_2.jpg" class="product-image" alt="PB2">
+          <div class="product-details">
+            <p><strong>Features:</strong> R7 9700X + RX 9070, 32GB RAM, 2TB M.2 PCIe</p>
+          </div>
+          <div class="divider"></div>
+          <div class="price-section">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>75 999</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>80 000</span>
+            <div class="badge">High End Build</div>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+            <button class="btn btn-secondary">View Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Zeus</h3>
+        </div>
+        <div class="card-content">
+          <img src="assets/images/build_3.jpg" class="product-image" alt="PB3">
+          <div class="product-details">
+            <p><strong>Features:</strong> Ryzen 5 5600G + RX 580 6GB, 16GB RAM, 500GB SSD</p>
+          </div>
+          <div class="divider"></div>
+          <div class="price-section">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>32 500</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>35 000</span>
+            <div class="badge">Best Seller</div>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+            <button class="btn btn-secondary">View Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Rose</h3>
+        </div>
+        <div class="card-content">
+          <img src="assets/images/build_4.jpg" class="product-image" alt="PB4">
+          <div class="product-details">
+            <p><strong>Specs:</strong> AMD Ryzen 3 3200G + GTX 1050 Ti + 16GB RAM + 1TB SSD</p>
+          </div>
+          <div class="divider"></div>
+          <div class="price-section">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>24 999</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>28 000</span>
+            <div class="badge">Budget Friendly</div>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+            <button class="btn btn-secondary">View Details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  
+    <!-- Add this after your existing categories section -->
+<div class="container">
+  <div class="section-title">
+    <h3>Browse Categories</h3>
+  </div>
+
+  <!-- Replace the entire categories-slider section with this updated version -->
+<div class="categories-slider-container">
+  <div class="categories-slider">
+    <div class="category-card">
+      <div class="category-image">
+        <img src="assets/images/pro.png" alt="Processors">
+      </div>
+      <h4>Processors</h4>
+    </div>
+
+    <div class="category-card">
+      <div class="category-image">
+        <img src="assets/images/mobo.png" alt="Motherboard">
+      </div>
+      <h4>Motherboard</h4>
+    </div>
+
+    <div class="category-card">
+      <div class="category-image">
+        <img src="assets/images/gpu.png" alt="Graphics Card">
+      </div>
+      <h4>Graphics Card</h4>
+    </div>
+
+    <div class="category-card">
+      <div class="category-image">
+        <img src="assets/images/memory.png" alt="Memory">
+      </div>
+      <h4>Memory</h4>
+    </div>
+
+     <div class="category-card">
+      <div class="category-image">
+        <img src="assets/images/gc.png" alt="Gaming Chair">
+      </div>
+      <h4>Gaming Chair</h4>
+    </div>
+
+    <div class="category-card">
+      <div class="category-image">
+        <img src="assets/images/keyboard.png" alt="Keyboard">
+      </div>
+      <h4>Keyboard</h4>
+    </div>
+
+    <div class="category-card">
+      <div class="category-image">
+        <img src="assets/images/case.png" alt="PC Case">
+      </div>
+      <h4>PC Case</h4>
+    </div>
+
+    <div class="category-card">
+      <div class="category-image">
+        <img src="assets/images/laptops.png" alt="Laptops">
+      </div>
+      <h4>Laptops</h4>
+    </div>
+
+    <div class="category-card">
+      <div class="category-image">
+        <img src="assets/images/monitor.png" alt="Monitor">
+      </div>
+      <h4>Monitor</h4>
+    </div>
+
+    <div class="category-card">
+      <div class="category-image">
+        <img src="assets/images/mouse.png" alt="Mouse">
+      </div>
+      <h4>Mouse</h4>
+    </div>
+
+     <div class="category-card">
+      <div class="category-image">
+        <img src="assets/images/ps.png" alt="Power Supply">
+      </div>
+      <h4>Power Supply</h4>
+    </div>
+
+     <div class="category-card">
+      <div class="category-image">
+        <img src="assets/images/ssd.png" alt="Solid State Drives">
+      </div>
+      <h4>Solid State Drives</h4>
+    </div>
+  </div>
+
+  <button class="slider-nav prev">
+    <i class="fas fa-chevron-left"></i>
+  </button>
+  <button class="slider-nav next">
+    <i class="fas fa-chevron-right"></i>
+  </button>
+</div>
+</div>
+</div>
+
+  
+
+<!-- Best Seller Carousel -->
+<div class="container">
+  <div class="section-title">
+    <h3>BEST SELLER</h3>
+  </div>
+
+  <div class="best-seller-carousel-container">
+    <div class="best-seller-carousel">
+      <!-- Item 1 -->
+      <div class="best-seller-item">
+        <div class="best-seller-badge">BEST SELLER</div>
+        <div class="best-seller-image">
+          <img src="assets/images/rtx.png" alt="NVIDIA RTX 4090">
+        </div>
+        <h4>NVIDIA RTX 4090</h4>
+        <div class="best-seller-price">
+          <span class="price"><i class="fa-solid fa-peso-sign"></i>89,999</span>
+          <span class="old-price"><i class="fa-solid fa-peso-sign"></i>95,000</span>
+        </div>
+        <button class="btn btn-primary">Add to Cart</button>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="best-seller-item">
+        <div class="best-seller-badge">BEST SELLER</div>
+        <div class="best-seller-image">
+          <img src="assets/images/ryzen7.png" alt="AMD Ryzen 9 7950X">
+        </div>
+        <h4>AMD Ryzen 9 7950X</h4>
+        <div class="best-seller-price">
+          <span class="price"><i class="fa-solid fa-peso-sign"></i>32,500</span>
+          <span class="old-price"><i class="fa-solid fa-peso-sign"></i>35,000</span>
+        </div>
+        <button class="btn btn-primary">Add to Cart</button>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="best-seller-item">
+        <div class="best-seller-badge">BEST SELLER</div>
+        <div class="best-seller-image">
+          <img src="assets/images/ssd.png" alt="Samsung 990 Pro 2TB">
+        </div>
+        <h4>Samsung 990 Pro 2TB</h4>
+        <div class="best-seller-price">
+          <span class="price"><i class="fa-solid fa-peso-sign"></i>12,999</span>
+          <span class="old-price"><i class="fa-solid fa-peso-sign"></i>14,500</span>
+        </div>
+        <button class="btn btn-primary">Add to Cart</button>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="best-seller-item">
+        <div class="best-seller-badge">BEST SELLER</div>
+        <div class="best-seller-image">
+          <img src="assets/images/ram.png" alt="Corsair Vengeance RGB 32GB">
+        </div>
+        <h4>Corsair Vengeance RGB 32GB</h4>
+        <div class="best-seller-price">
+          <span class="price"><i class="fa-solid fa-peso-sign"></i>7,499</span>
+          <span class="old-price"><i class="fa-solid fa-peso-sign"></i>8,200</span>
+        </div>
+        <button class="btn btn-primary">Add to Cart</button>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="best-seller-item">
+        <div class="best-seller-badge">BEST SELLER</div>
+        <div class="best-seller-image">
+          <img src="assets/images/keyboard.png" alt="Mechanical Keyboard">
+        </div>
+        <h4>Mechanical Keyboard</h4>
+        <div class="best-seller-price">
+          <span class="price"><i class="fa-solid fa-peso-sign"></i>3,999</span>
+          <span class="old-price"><i class="fa-solid fa-peso-sign"></i>4,500</span>
+        </div>
+        <button class="btn btn-primary">Add to Cart</button>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="best-seller-item">
+        <div class="best-seller-badge">BEST SELLER</div>
+        <div class="best-seller-image">
+          <img src="assets/images/mouse.png" alt="Gaming Mouse">
+        </div>
+        <h4>Gaming Mouse</h4>
+        <div class="best-seller-price">
+          <span class="price"><i class="fa-solid fa-peso-sign"></i>2,499</span>
+          <span class="old-price"><i class="fa-solid fa-peso-sign"></i>2,800</span>
+        </div>
+        <button class="btn btn-primary">Add to Cart</button>
+      </div>
+
+      <!-- Item 7 -->
+      <div class="best-seller-item">
+        <div class="best-seller-badge">BEST SELLER</div>
+        <div class="best-seller-image">
+          <img src="assets/images/monitor.png" alt="27-inch Gaming Monitor">
+        </div>
+        <h4>27-inch Gaming Monitor</h4>
+        <div class="best-seller-price">
+          <span class="price"><i class="fa-solid fa-peso-sign"></i>15,999</span>
+          <span class="old-price"><i class="fa-solid fa-peso-sign"></i>17,500</span>
+        </div>
+        <button class="btn btn-primary">Add to Cart</button>
+      </div>
+
+      <!-- Item 8 -->
+      <div class="best-seller-item">
+        <div class="best-seller-badge">BEST SELLER</div>
+        <div class="best-seller-image">
+          <img src="assets/images/ps.png" alt="850W Power Supply">
+        </div>
+        <h4>850W Power Supply</h4>
+        <div class="best-seller-price">
+          <span class="price"><i class="fa-solid fa-peso-sign"></i>5,999</span>
+          <span class="old-price"><i class="fa-solid fa-peso-sign"></i>6,500</span>
+        </div>
+        <button class="btn btn-primary">Add to Cart</button>
+      </div>
+
+      <!-- Item 9 -->
+      <div class="best-seller-item">
+        <div class="best-seller-badge">BEST SELLER</div>
+        <div class="best-seller-image">
+          <img src="assets/images/cooler.png" alt="Liquid CPU Cooler">
+        </div>
+        <h4>Liquid CPU Cooler</h4>
+        <div class="best-seller-price">
+          <span class="price"><i class="fa-solid fa-peso-sign"></i>4,499</span>
+          <span class="old-price"><i class="fa-solid fa-peso-sign"></i>5,200</span>
+        </div>
+        <button class="btn btn-primary">Add to Cart</button>
+      </div>
+
+      <!-- Item 10 -->
+      <div class="best-seller-item">
+        <div class="best-seller-badge">BEST SELLER</div>
+        <div class="best-seller-image">
+          <img src="assets/images/headset.png" alt="Gaming Headset">
+        </div>
+        <h4>Gaming Headset</h4>
+        <div class="best-seller-price">
+          <span class="price"><i class="fa-solid fa-peso-sign"></i>3,299</span>
+          <span class="old-price"><i class="fa-solid fa-peso-sign"></i>3,800</span>
+        </div>
+        <button class="btn btn-primary">Add to Cart</button>
+      </div>
+    </div>
+
+    <button class="best-seller-nav prev">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    <button class="best-seller-nav next">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
+</div>
+
+
+  <!-- New Arrivals Section -->
+<div class="container">
+  <div class="section-title">
+    <h3>NEW ARRIVALS</h3>
+    <span class="new-badge">Just Released</span>
+  </div>
+
+  <div class="new-arrivals-container">
+    <div class="new-arrivals-grid">
+      <!-- Item 1 -->
+      <div class="new-arrival-item">
+        <div class="new-arrival-badge">NEW</div>
+        <div class="new-arrival-image">
+          <img src="assets/images/rtx5060.png" alt="NVIDIA RTX 5060">
+          <div class="new-arrival-overlay">
+            <button class="quick-view-btn">Quick View</button>
+          </div>
+        </div>
+        <div class="new-arrival-content">
+          <h4>NVIDIA RTX 5060</h4>
+          <p class="new-arrival-desc">Next-gen gaming performance</p>
+          <div class="new-arrival-price">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>32,999</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>36,500</span>
+          </div>
+          <div class="new-arrival-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="new-arrival-item">
+        <div class="new-arrival-badge">NEW</div>
+        <div class="new-arrival-image">
+          <img src="assets/images/ryzen7.png" alt="AMD Ryzen 7 8700G">
+          <div class="new-arrival-overlay">
+            <button class="quick-view-btn">Quick View</button>
+          </div>
+        </div>
+        <div class="new-arrival-content">
+          <h4>AMD Ryzen 7 8700G</h4>
+          <p class="new-arrival-desc">Powerful APU with RDNA 3 graphics</p>
+          <div class="new-arrival-price">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>21,999</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>24,000</span>
+          </div>
+          <div class="new-arrival-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="new-arrival-item">
+        <div class="new-arrival-badge">NEW</div>
+        <div class="new-arrival-image">
+          <img src="assets/images/dominator_rgb.png" alt="Corsair Dominator Platinum RGB DDR5">
+          <div class="new-arrival-overlay">
+            <button class="quick-view-btn">Quick View</button>
+          </div>
+        </div>
+        <div class="new-arrival-content">
+          <h4>Corsair Dominator Platinum RGB DDR5</h4>
+          <p class="new-arrival-desc">6400MHz 32GB Kit</p>
+          <div class="new-arrival-price">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>15,499</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>17,000</span>
+          </div>
+          <div class="new-arrival-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="new-arrival-item">
+        <div class="new-arrival-badge">NEW</div>
+        <div class="new-arrival-image">
+          <img src="assets/images/wd_black.png" alt="WD Black SN850X">
+          <div class="new-arrival-overlay">
+            <button class="quick-view-btn">Quick View</button>
+          </div>
+        </div>
+        <div class="new-arrival-content">
+          <h4>WD Black SN850X</h4>
+          <p class="new-arrival-desc">2TB PCIe 4.0 NVMe SSD</p>
+          <div class="new-arrival-price">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>11,999</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>13,500</span>
+          </div>
+          <div class="new-arrival-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="new-arrival-item">
+        <div class="new-arrival-badge">NEW</div>
+        <div class="new-arrival-image">
+          <img src="assets/images/nzxt_kraken.png" alt="NZXT Kraken Elite 360">
+          <div class="new-arrival-overlay">
+            <button class="quick-view-btn">Quick View</button>
+          </div>
+        </div>
+        <div class="new-arrival-content">
+          <h4>NZXT Kraken Elite 360</h4>
+          <p class="new-arrival-desc">RGB AIO Liquid Cooler</p>
+          <div class="new-arrival-price">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>12,499</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>14,000</span>
+          </div>
+          <div class="new-arrival-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="new-arrival-item">
+        <div class="new-arrival-badge">NEW</div>
+        <div class="new-arrival-image">
+          <img src="assets/images/samsung_odesy.png" alt="Samsung Odyssey G8">
+          <div class="new-arrival-overlay">
+            <button class="quick-view-btn">Quick View</button>
+          </div>
+        </div>
+        <div class="new-arrival-content">
+          <h4>Samsung Odyssey G8</h4>
+          <p class="new-arrival-desc">34" QD-OLED Curved Gaming Monitor</p>
+          <div class="new-arrival-price">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>65,999</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>72,000</span>
+          </div>
+          <div class="new-arrival-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 7 -->
+      <div class="new-arrival-item">
+        <div class="new-arrival-badge">NEW</div>
+        <div class="new-arrival-image">
+          <img src="assets/images/black_widowv4.png" alt="Razer BlackWidow V4 Pro">
+          <div class="new-arrival-overlay">
+            <button class="quick-view-btn">Quick View</button>
+          </div>
+        </div>
+        <div class="new-arrival-content">
+          <h4>Razer BlackWidow V4 Pro</h4>
+          <p class="new-arrival-desc">Mechanical Gaming Keyboard</p>
+          <div class="new-arrival-price">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>9,999</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>11,500</span>
+          </div>
+          <div class="new-arrival-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 8 -->
+      <div class="new-arrival-item">
+        <div class="new-arrival-badge">NEW</div>
+        <div class="new-arrival-image">
+          <img src="assets/images/superlight2.png" alt="Logitech G Pro X Superlight 2">
+          <div class="new-arrival-overlay">
+            <button class="quick-view-btn">Quick View</button>
+          </div>
+        </div>
+        <div class="new-arrival-content">
+          <h4>Logitech G Pro X Superlight 2</h4>
+          <p class="new-arrival-desc">Wireless Gaming Mouse</p>
+          <div class="new-arrival-price">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>7,499</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>8,200</span>
+          </div>
+          <div class="new-arrival-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 9 -->
+      <div class="new-arrival-item">
+        <div class="new-arrival-badge">NEW</div>
+        <div class="new-arrival-image">
+          <img src="assets/images/arctis_nova.png" alt="SteelSeries Arctis Nova Pro">
+          <div class="new-arrival-overlay">
+            <button class="quick-view-btn">Quick View</button>
+          </div>
+        </div>
+        <div class="new-arrival-content">
+          <h4>SteelSeries Arctis Nova Pro</h4>
+          <p class="new-arrival-desc">Wireless Gaming Headset</p>
+          <div class="new-arrival-price">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>13,999</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>15,500</span>
+          </div>
+          <div class="new-arrival-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 10 -->
+      <div class="new-arrival-item">
+        <div class="new-arrival-badge">NEW</div>
+        <div class="new-arrival-image">
+          <img src="assets/images/lian_li.png" alt="Lian Li O11 Dynamic Evo RGB">
+          <div class="new-arrival-overlay">
+            <button class="quick-view-btn">Quick View</button>
+          </div>
+        </div>
+        <div class="new-arrival-content">
+          <h4>Lian Li O11 Dynamic Evo RGB</h4>
+          <p class="new-arrival-desc">Tempered Glass Case</p>
+          <div class="new-arrival-price">
+            <span class="price"><i class="fa-solid fa-peso-sign"></i>8,999</span>
+            <span class="old-price"><i class="fa-solid fa-peso-sign"></i>10,200</span>
+          </div>
+          <div class="new-arrival-actions">
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- Customer Feedback Section -->
+<div class="feedback-section-wrapper">
+  <div class="feedback-section-container">
+    <div class="feedback-decoration-top">
+      <div class="decoration-line"></div>
+      <div class="decoration-icon">
+        <i class="fas fa-quote-left"></i>
+      </div>
+      <div class="decoration-line"></div>
+    </div>
+    
+    <div class="container">
+      <div class="section-title">
+        <h3>Customer Feedback</h3>
+        <span class="feedback-badge">What Our Customers Say</span>
+      </div>
+
+      <div class="feedback-carousel-container">
+        <div class="feedback-carousel">
+          <!-- Slide 1 (Reviews 1-3) -->
+          <div class="feedback-slide">
+            <!-- Feedback 1 -->
+            <div class="feedback-item">
+              <div class="feedback-content">
+                <div class="rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="feedback-text">"The Prometheus build exceeded my expectations. The performance is flawless for both gaming and work. CLICKERS provided excellent support throughout the process!"</p>
+                <div class="customer-info">
+                  <div class="customer-avatar">
+                    <i class="fas fa-user"></i>
+                  </div>
+                  <div class="customer-details">
+                    <h4>Mark Santos</h4>
+                    <p>Gaming Enthusiast</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feedback 2 -->
+            <div class="feedback-item">
+              <div class="feedback-content">
+                <div class="rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="feedback-text">"I purchased the Zeus build for my design work and it handles all my applications smoothly. Great value for money and the delivery was faster than expected."</p>
+                <div class="customer-info">
+                  <div class="customer-avatar">
+                    <i class="fas fa-user"></i>
+                  </div>
+                  <div class="customer-details">
+                    <h4>Sarah Lim</h4>
+                    <p>Graphic Designer</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feedback 3 -->
+            <div class="feedback-item">
+              <div class="feedback-content">
+                <div class="rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="feedback-text">"The customer service at CLICKERS is exceptional. They helped me customize my Aeries build perfectly for my streaming needs. Couldn't be happier with my purchase!"</p>
+                <div class="customer-info">
+                  <div class="customer-avatar">
+                    <i class="fas fa-user"></i>
+                  </div>
+                  <div class="customer-details">
+                    <h4>James Reyes</h4>
+                    <p>Content Creator</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 (Reviews 4-6) -->
+          <div class="feedback-slide">
+            <!-- Feedback 4 -->
+            <div class="feedback-item">
+              <div class="feedback-content">
+                <div class="rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="far fa-star"></i>
+                </div>
+                <p class="feedback-text">"The Rose build is perfect for my son's first gaming PC. It runs all his favorite games smoothly and the price was very reasonable. Will definitely recommend to others."</p>
+                <div class="customer-info">
+                  <div class="customer-avatar">
+                    <i class="fas fa-user"></i>
+                  </div>
+                  <div class="customer-details">
+                    <h4>Maria Gonzales</h4>
+                    <p>Parent</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feedback 5 -->
+            <div class="feedback-item">
+              <div class="feedback-content">
+                <div class="rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="feedback-text">"I've been a loyal customer of CLICKERS for years. Their components are always top quality and their builds are reliable. The after-sales support is unmatched!"</p>
+                <div class="customer-info">
+                  <div class="customer-avatar">
+                    <i class="fas fa-user"></i>
+                  </div>
+                  <div class="customer-details">
+                    <h4>Robert Tan</h4>
+                    <p>IT Professional</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feedback 6 -->
+            <div class="feedback-item">
+              <div class="feedback-content">
+                <div class="rating">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="feedback-text">"The Aeries build is an absolute beast! Handles everything I throw at it without breaking a sweat. Worth every penny for serious gamers and content creators."</p>
+                <div class="customer-info">
+                  <div class="customer-avatar">
+                    <i class="fas fa-user"></i>
+                  </div>
+                  <div class="customer-details">
+                    <h4>Jennifer Lee</h4>
+                    <p>Video Editor</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="feedback-nav prev">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="feedback-nav next">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+        
+        <div class="feedback-indicators">
+          <div class="feedback-indicator active"></div>
+          <div class="feedback-indicator"></div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="feedback-decoration-bottom">
+      <div class="decoration-line"></div>
+      <div class="decoration-icon">
+        <i class="fas fa-quote-right"></i>
+      </div>
+      <div class="decoration-line"></div>
+    </div>
+  </div>
+</div>
+  <!-- END OF REVIEWS section -->
+
+<footer class="modern-footer">
+  <!-- First Row: Social Media, Information, Payment Methods -->
+  <div class="footer-top">
+    <div class="footer-section social-section">
+  <h4>Follow Us</h4>
+  <div class="social-icons">
+    <a href="https://www.facebook.com/clickerstech" class="social-link" target="_blank">
+      <img src="assets/images/fb.png" alt="Facebook">
+    </a>
+    <a href="https://www.tiktok.com/@clickers08" class="social-link" target="_blank">
+      <img src="assets/images/tt.png" alt="TikTok">
+    </a>
+  </div>
+  </div>
+    
+    <div class="footer-section info-section">
+      <h4>Information</h4>
+      <div class="info-links">
+        <a href="#">Terms & Conditions</a>
+        <a href="#">FAQ's</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Returns & Refunds</a>
+      </div>
+    </div>
+    
+    <div class="footer-section payment-section">
+  <h4>Payment Methods</h4>
+  <div class="payment-methods">
+    <div class="payment-icon">
+      <img src="assets/images/cash.png" alt="Cash">
+      <span>Cash</span>
+    </div>
+    <div class="payment-icon">
+      <img src="assets/images/gcash.png" alt="GCash">
+      <span>GCash</span>
+    </div>
+    <div class="payment-icon">
+      <img src="assets/images/paymaya.png" alt="PayMaya">
+      <span>PayMaya</span>
+    </div>
+    <div class="payment-icon">
+      <img src="assets/images/bt.png" alt="Bank Transfer">
+      <span>Bank Transfer</span>
+    </div>
+    <div class="payment-icon">
+      <img src="assets/images/cc.png" alt="Credit Card">
+      <span>Credit Card</span>
+    </div>
+  </div>
+</div>
+  </div>
+  
+  <!-- Second Row: Branches -->
+  <div class="footer-bottom">
+    <h4>Our Branches</h4>
+    <div class="branches-container">
+      <div class="branch-card">
+        <div class="branch-map">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3827.6599283383835!2d121.1052009760602!3d16.391277030734113!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33905af22110bee9%3A0x8442992502e8c481!2sClickers%20Technologies%20-%20Bambang%20Branch!5e0!3m2!1sen!2sph!4v1757700265255!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" 
+            width="100%" 
+            height="150" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="branch-info">
+          <h5>Bambang Branch</h5>
+          <p><i class="fas fa-phone"></i> +63 9773032287</p>
+          <p><i class="fas fa-clock"></i> Mon-Sat: 10AM-5PM</p>
+          <p><i class="fas fa-clock"></i> Sun: CLOSED</p>
+        </div>
+      </div>
+      
+      <div class="branch-card">
+        <div class="branch-map">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.8193848672217!2d121.1502287760613!3d16.484680728180187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33904565680b5f3b%3A0x250acb2bd50a780a!2sClickers%20Technologies%20-%20Bayombong%20Main!5e0!3m2!1sen!2sph!4v1757700561967!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" 
+            width="100%" 
+            height="150" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="branch-info">
+          <h5>Bayombong Main Branch</h5>
+          <p><i class="fas fa-phone"></i> +63 9052332070</p>
+          <p><i class="fas fa-clock"></i> Mon-Sat: 8AM-5PM</p>
+          <p><i class="fas fa-clock"></i> Sun: CLOSED</p>
+        </div>
+      </div>
+      
+      <div class="branch-card">
+        <div class="branch-map">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.2419130860194!2d121.1756575760616!3d16.513880327379105!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x339041496cb1d099%3A0xc9b4dd96dd75b55b!2sClickers%20Technologies%20-%20Solano%20Branch!5e0!3m2!1sen!2sph!4v1757700621029!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" 
+            width="100%" 
+            height="150" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="branch-info">
+          <h5>Solano Branch</h5>
+          <p><i class="fas fa-phone"></i> +63 9053913334</p>
+          <p><i class="fas fa-clock"></i> Mon-Sat: 10AM-5PM</p>
+          <p><i class="fas fa-clock"></i> Sun: 7AM-12PM</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+ <!-- Modal Structure - UPDATED -->
+<div class="modal-overlay" id="productModal">
+  <div class="modal-container">
+    <div class="modal-header">
+      <h2 class="modal-title" id="modalProductName">Product Name</h2>
+      <button class="modal-close" id="modalCloseTop">&times;</button>
+    </div>
+    
+    <div class="modal-content">
+      <!-- First Row: Image and Components -->
+      <div class="modal-row">
+        <div class="modal-image-container">
+          <img src="" alt="Product Image" class="modal-image" id="modalImage">
+        </div>
+        
+        <div class="modal-components-container">
+          <div class="modal-section">
+            <h3 class="modal-section-title"><i class="fas fa-microchip"></i> Specs</h3>
+            <ul class="components-list" id="modalComponents">
+              <!-- Components will be added via JavaScript -->
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Second Row: Description -->
+      <div class="modal-row">
+        <div class="modal-section full-width">
+          <h3 class="modal-section-title"><i class="fas fa-info-circle"></i> Description</h3>
+          <div class="modal-description-container">
+            <p class="modal-description" id="modalDescription">
+              <!-- Description will be added via JavaScript -->
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="modal-actions">
+      <button class="modal-btn-close" id="modalCloseBtn">Close</button>
+    </div>
+  </div>
+</div>
+
+  
+  <!-- Copyright -->
+  <div class="footer-copyright">
+    <p>&copy; 2023 CLICKERS Technologies. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
